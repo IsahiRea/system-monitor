@@ -1,0 +1,18 @@
+# Build artifacts
+build/*.o
+build/test_runner
+sysmon
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Debug
+core
+*.dSYM/
+
+# OS
+.DS_Store
